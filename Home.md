@@ -10,5 +10,5 @@ Things needed to get the world going:
   
 Movement methods for the world:  
 - movePlayer#(currentLocation)  
-This method will check if the player can THEN move the player to the a direction, a direction being (N, E, S, W) (Up or -6 squares or whatever).  
+This method will check if the player can THEN move the player to that direction, a direction being (N, E, S, W) (Up or -6 squares or whatever).  
  
