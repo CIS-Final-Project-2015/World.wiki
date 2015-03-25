@@ -11,7 +11,8 @@ Things needed to get the world going:
   
 Movement methods for the world:  
 - .movePlayer#(currentLocation)  
-This method will check if the player can return currentLocation of the player to that direction (#), a direction being N, E, S, or W. Standing for the cardinal directions. I.e: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 sqaure.
+This method will check if the player can return currentLocation of the player to that direction (#), a direction being N, E, S, or W. Standing for the cardinal directions.  
+I.e: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 sqaure.
  
 Retrieve surrounding descriptions:  
 - .getSurroundings(currentLocation)
