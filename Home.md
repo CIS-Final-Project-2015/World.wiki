@@ -10,5 +10,5 @@ Things needed to get the world going:
   
 Movement methods for the world:  
 - movePlayer#(currentLocation)  
-This method will check if the player can THEN move the player to that direction, a direction being N, E, S, or W. Standing for the cardinal directions.
+This method will check if the player can THEN move the player to that direction (#), a direction being N, E, S, or W. Standing for the cardinal directions.
  
