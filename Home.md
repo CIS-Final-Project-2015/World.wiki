@@ -16,4 +16,4 @@ I.e: want to move north, assignment.movePlayerN(currentLocation) will move the p
  
 Retrieve surrounding descriptions:  
 - .getSurroundings(currentLocation)
-This method will return a 
+This method will return a string of the surrounding squares of the player.
