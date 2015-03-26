@@ -15,14 +15,14 @@ This method will check if the player can move  your currentLocation of the playe
 I.e: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 square.
  
 Retrieve surrounding descriptions:  
-- .getSurroundings(currentLocation)
+- .getSurroundings(currentLocation)  
 This method will return a string of the available surrounding squares, meaning it will not show north if you cannot move north. I don't feel like typing out what it looks like so just try it for yourself.  
   
 You are able to print a square and it will give you all of its characteristics such as biome type, and description. 
 I.e: print(assignment.map[Square#])  
   
-Dungeon Methods:
-Same as the world, the dungeon only needs the integer currentLocation to run. The function to call to initiate a dungeon is dunWorld(currentLocation)
+Dungeon Methods:  
+Same as the world, the dungeon only needs the integer currentLocation to run. The function to call to initiate a dungeon is dunWorld(currentLocation)  
   
 - It uses the same movement methods as the world, except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED.
 
