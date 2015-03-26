@@ -18,9 +18,22 @@ Retrieve surrounding descriptions:
 - .getSurroundings(currentLocation)  
 This method will return a string of the available surrounding squares, meaning it will not show north if you cannot move north. I don't feel like typing out what it looks like so just try it for yourself.  
   
-You are able to print a square and it will give you all of its characteristics such as biome type, and description. 
-I.e: print(assignment.map[Square#])  
+- .returnBiome(currentLocation)  
+This method will return an integer corresponding to the type of biome it is.  
+The list follows as:  
+0 : "Impassable"  
+1 : "Urban"  
+2 : "Aquatic"  
+3 : "Marsh"  
+4 : "Desert"  
+5 : "Mountains"  
+6 : "Hills"  
+7 : "Forest"  
+8 : "Plains"  
+9 : "Dungeon"  
   
+You are able to print a square and it will give you all of its characteristics such as biome type, and description. I.e: print(assignment.map[Square#])  
+ 
 Dungeon Methods:  
 Same as the world, the dungeon only needs the integer currentLocation to run. The function to call to initiate a dungeon is dunWorld(currentLocation)  
   
