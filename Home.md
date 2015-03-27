@@ -35,10 +35,11 @@ The list follows as:
   
 --
 - The map is a list of objects, using index as the order of the squares from 0 to 35. It can be accessed by using TheWorld.map[index of square].  
-- You are able to print a square and it will give you all of its characteristics such as biome type, and description. Ex: print(TheWorld.map[Square#])  
+- You are able to print a square and it will give you all of its characteristics such as biome type, description, it's form, if it is a room, if its the final square, and if it has a door. Ex: print(TheWorld.map[Square#])  
  
 Dungeon Methods:  
 Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). Beware the dungeon follows the one on the whiteboard, you will more than likely get lost if you do not use it.  
   
 - It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
-- I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.
+- I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.  
+- Doors will be randomly generated on rooms, some rooms will have doors, some rooms will not.  
