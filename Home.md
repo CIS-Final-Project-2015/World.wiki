@@ -4,15 +4,16 @@ Here I will be posting all the methods the world uses so you don't have shuffle 
 
 These will more than likely be utterly useless to you unless you are coding the #main.  
   
+---------
 Things needed to get the world going:  
-- currentLocation (Just set to 0 in the #main)
-- initialize the world, which is 'World'. Ex: assignment = World(currentLocation)
+- currentLocation (Just set to 0 in the #main) This is the current square the player is in.
+- Tnitialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
 Movement methods for the world:  
 - .movePlayer#(currentLocation)  
 This method will check if the player can move  your currentLocation of the player to that direction (#), a direction being N, E, S, or W, then if it passes it will move one square equivalent of movement. Beware if it fails the check it will return currentLocation UNCHANGED.  
-Ex: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 square.
+Ex: want to move north, TheWorld.movePlayerN(currentLocation) will move the player up 1 square.
  
 Retrieve surrounding descriptions:  
 - .getSurroundings(currentLocation)  
@@ -32,10 +33,12 @@ The list follows as:
 8 : "Plains"  
 9 : "Dungeon"  
   
-You are able to print a square and it will give you all of its characteristics such as biome type, and description. Ex: print(assignment.map[Square#])  
+--
+- The map is a list of objects, using index as the order of the squares from 0 to 35. It can be accessed by using TheWorld.map[index of square].  
+- You are able to print a square and it will give you all of its characteristics such as biome type, and description. Ex: print(TheWorld.map[Square#])  
  
 Dungeon Methods:  
-Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). 
+Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). Beware the dungeon follows the one on the whiteboard, you will more than likely get lost if you do not use it.  
   
 - It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
 - I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.
