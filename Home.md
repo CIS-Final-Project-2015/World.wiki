@@ -6,13 +6,13 @@ These will more than likely be utterly useless to you unless you are coding the 
   
 Things needed to get the world going:  
 - currentLocation (Just set to 0 in the #main)
-- initialize the world, which is 'World'. I.e: assignment = World(currentLocation)
+- initialize the world, which is 'World'. Ex: assignment = World(currentLocation)
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
 Movement methods for the world:  
 - .movePlayer#(currentLocation)  
-This method will check if the player can move  your currentLocation of the player to that direction (#), a direction being N, E, S, or W, then if it passes it will move one square equivalent of movement. Beware if it fails the check it will return currentLocation UNCHANGED. 
-I.e: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 square.
+This method will check if the player can move  your currentLocation of the player to that direction (#), a direction being N, E, S, or W, then if it passes it will move one square equivalent of movement. Beware if it fails the check it will return currentLocation UNCHANGED.  
+Ex: want to move north, assignment.movePlayerN(currentLocation) will move the player up 1 square.
  
 Retrieve surrounding descriptions:  
 - .getSurroundings(currentLocation)  
@@ -32,7 +32,7 @@ The list follows as:
 8 : "Plains"  
 9 : "Dungeon"  
   
-You are able to print a square and it will give you all of its characteristics such as biome type, and description. I.e: print(assignment.map[Square#])  
+You are able to print a square and it will give you all of its characteristics such as biome type, and description. Ex: print(assignment.map[Square#])  
  
 Dungeon Methods:  
 Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). 
