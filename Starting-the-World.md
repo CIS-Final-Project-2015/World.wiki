@@ -9,7 +9,7 @@ Also please note I have included simple UI's just for testing purposes inside th
 ---------
 Things needed to get the world going:  
 - currentLocation (Just set to 0 in the #main) This is the current square the player is in.
-- Tnitialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)  
+- To initialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)  
 **I'll be using this as the example from here forward.**
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
