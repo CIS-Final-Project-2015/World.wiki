@@ -4,6 +4,7 @@ Here I will be posting all the methods the world uses so you don't have shuffle 
 
 These will more than likely be utterly useless to you unless you are coding the #main.  
   
+Also please note I have included simple UI's just for testing purposes inside the DungeonWorld.py, and TheWorld.py, so you may need to remove them if you wish to create your own #main.  
 ---------
 Things needed to get the world going:  
 - currentLocation (Just set to 0 in the #main) This is the current square the player is in.
