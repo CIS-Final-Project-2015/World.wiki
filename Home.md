@@ -37,5 +37,5 @@ You are able to print a square and it will give you all of its characteristics s
 Dungeon Methods:  
 Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). 
   
-- It uses the same movement methods as the world, except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED.
-
+- It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
+- I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.
