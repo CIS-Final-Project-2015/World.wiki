@@ -23,7 +23,7 @@ Retrieve surrounding descriptions:
 This method will return a string of the available surrounding squares, meaning it will not show north if you cannot move north. I don't feel like typing out what it looks like so just try it for yourself.  
   
 - .returnBiome(currentLocation)  
-This method will return an integer corresponding to the type of biome it is.  
+This method will return an integer **corresponding to the type of biome the player is inside**.
 The list follows as:  
 0 : "Impassable"  
 1 : "Urban"  
