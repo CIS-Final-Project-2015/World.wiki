@@ -7,7 +7,7 @@ These will more than likely be utterly useless to you unless you are coding the 
 ---------
 Things needed to get the world going:  
 - currentLocation (Just set to 0 in the #main) This is the current square the player is in.
-- Tnitialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)   ** I will be using this as the example from here forward.**
+- Tnitialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)   **I'll will be using this as the example from here forward.**
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
 Movement methods for the world:  
