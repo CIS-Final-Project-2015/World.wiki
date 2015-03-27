@@ -12,6 +12,8 @@ Things needed to get the world going:
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
 Movement methods for the world:  
+These movement methods are used by redefining currentLocation like so:
+  currentLocation = TheWorld.movePlayerE(currentLocation)
 - .movePlayer#(currentLocation)  
 This method will check if the player can move  your currentLocation of the player to that direction (#), a direction being N, E, S, or W, then if it passes it will move one square equivalent of movement. Beware if it fails the check it will return currentLocation UNCHANGED.  
 Ex: want to move north, TheWorld.movePlayerN(currentLocation) will move the player up 1 square.
