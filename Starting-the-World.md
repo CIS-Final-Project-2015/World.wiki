@@ -50,4 +50,4 @@ Same as the world, the dungeon needs the integer currentLocation to run, and dun
 - Doors will be randomly generated on rooms, some rooms will have doors, some rooms will not.  
 - returnDoor(currentLocation)  
 Use this method to get a 2 item list if the room has a door and if that door is locked.  [This value being if there is a door, This value if it is locked] all squares will be defaulted to locked just for clarity so you must check if there is a door first before you check if it is locked. If the value from the method is [1,1] that means there is a door, and it is locked. [0,1] means there is no door. [1,0] means there is a door, and it is unlocked.  
-**Remember, all squares default to locked **
+*Remember, all squares default to locked *
