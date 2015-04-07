@@ -48,3 +48,6 @@ Same as the world, the dungeon needs the integer currentLocation to run, and dun
 - It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
 - I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.  
 - Doors will be randomly generated on rooms, some rooms will have doors, some rooms will not.  
+- returnDoor(currentLocation)  
+Use this method to get a 2 item list if the room has a door and if that door is locked.  [This value being if there is a door, This value if it is locked] all squares will be defaulted to locked just for clarity so you must check if there is a door first before you check if it is locked. If the value from the method is [1,1] that means there is a door, and it is locked. [0,1] means there is no door. [1,0] means there is a door, and it is unlocked.  
+**Remember, all squares default to locked **   
