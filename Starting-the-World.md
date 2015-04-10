@@ -43,9 +43,8 @@ The list follows as:
 - You are able to print a square and it will give you all of its characteristics such as biome type, description, it's form, if it is a room, if its the final square, and if it has a door. Ex: print(TheWorld.map[Square#])  
  
 Dungeon Methods:  
-Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt and dungeon2.txt. The function to call to initiate a dungeon is dunWorld(). Beware the dungeons follow the two on the whiteboard, you will more than likely get lost if you do not use it.  
-  
-Each dungeon requires its own special spawn point, to retrieve this you must use the line **currentLocation = dunWorld.spawnLocation**  
+the dungeon needs, adungeon1.txt and dungeon2.txt to run. The function to call to initiate a dungeon is dunWorld(). Beware the dungeons follow the two on the whiteboard, you will more than likely get lost if you do not use it.  
+ 
   
   
 - It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
