@@ -9,7 +9,7 @@ Also please note I have included simple UI's just for testing purposes inside th
 ---------
 Things needed to get the world going:  
 - currentLocation (Just set to 0 in the #main) This is the current square the player is in.
-- To initialize the world, which is 'World'. Ex: TheWorld = World(currentLocation)  
+- To initialize the world, which is 'World'. Ex: TheWorld = World()  
 **I'll be using this as the example from here forward.**
 - DungeonWorld.py must be in the same directory, along with dungeon1.txt
   
@@ -43,11 +43,16 @@ The list follows as:
 - You are able to print a square and it will give you all of its characteristics such as biome type, description, it's form, if it is a room, if its the final square, and if it has a door. Ex: print(TheWorld.map[Square#])  
  
 Dungeon Methods:  
-Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt. The function to call to initiate a dungeon is dunWorld(currentLocation). Beware the dungeon follows the one on the whiteboard, you will more than likely get lost if you do not use it.  
+Same as the world, the dungeon needs the integer currentLocation to run, and dungeon1.txt and dungeon2.txt. The function to call to initiate a dungeon is dunWorld(). Beware the dungeons follow the two on the whiteboard, you will more than likely get lost if you do not use it.  
+  
+Each dungeon requires its own special spawn point, to retrieve this you must use the line **currentLocation = dunWorld.spawnLocation**  
+  
   
 - It uses the same movement methods as the world (.movePlayer#(currentLocation)), except checks if the square in question is allowed to exit in that way. If it passes, it moves, if it fails, it returns currentLocation UNCHANGED, just like the world.
 - I am working on adding more methods for the dungeon, like retrieving exits for a square, doors, rooms, etc.  
-- Doors will be randomly generated on rooms, some rooms will have doors, some rooms will not.  
+- Doors will be randomly generated on rooms, some rooms will have doors, some rooms will not.   
 - returnDoor(currentLocation)  
 Use this method to get a 2 item list if the room has a door and if that door is locked.  [This value being if there is a door, This value if it is locked] all squares will be defaulted to locked just for clarity so you must check if there is a door first before you check if it is locked. If the value from the method is [1,1] that means there is a door, and it is locked. [0,1] means there is no door. [1,0] means there is a door, and it is unlocked.  
-**Remember, all squares default to locked.**
+**Remember, all squares default to locked.**  
+- unlockDoor(currentLocation)  
+This method will unlock the door in the current position of the player. But the door will still be present, just unlocked.
